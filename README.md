@@ -41,4 +41,4 @@ My projects also explore how AI can help farmers monitor crops and help readers 
 | Project | What I'm building |
 | --- | --- |
 | [KrushiMitra](https://github.com/PRTAWARE/KrushiMitra) | A Flutter app that brings crop scans, satellite imagery, and irrigation guidance together for farmers. |
-| [Constitution AI](https://github.com/PRTAWARE/constitution-ai) | An offline Python assistant that uses FAISS and local language models to answer questions about the Indian Constitution. |
+| [Indian Constitution RAG](https://github.com/PRTAWARE/indian-constitution-rag) | An offline Python assistant that uses FAISS and local language models to answer questions about the Indian Constitution. |
