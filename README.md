@@ -11,11 +11,11 @@ My projects also explore how AI can help farmers monitor crops and help readers 
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML, CSS, JavaScript, React.js" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML, CSS, JavaScript, React.js" title="HTML, CSS, JavaScript, React.js" />
 
 ### Java & Backend
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate&theme=dark" alt="Core Java, Spring Boot, Hibernate" />
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate&theme=dark" alt="Core Java, Spring Boot, Hibernate" title="Core Java, Spring Boot, Hibernate" />
 
 <img src="https://img.shields.io/badge/OOP-2f2f2f?style=for-the-badge" alt="OOP" /> <img src="https://img.shields.io/badge/REST%20APIs-2f2f2f?style=for-the-badge" alt="REST APIs" /> <img src="https://img.shields.io/badge/JPA-2f2f2f?style=for-the-badge" alt="JPA" /> <img src="https://img.shields.io/badge/Spring%20Security-2f2f2f?style=for-the-badge" alt="Spring Security" /> <img src="https://img.shields.io/badge/JWT-2f2f2f?style=for-the-badge" alt="JWT" />
 
@@ -26,13 +26,13 @@ My projects also explore how AI can help farmers monitor crops and help readers 
 
 ### Testing
 
-<img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman" />
+<img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman" title="Postman" />
 
 <img src="https://img.shields.io/badge/JUnit-2f2f2f?style=for-the-badge" alt="JUnit" /> <img src="https://img.shields.io/badge/Mockito-2f2f2f?style=for-the-badge" alt="Mockito" />
 
 ### Cloud, DevOps & Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,azure&theme=dark" alt="Git, GitHub, Docker, Microsoft Azure" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,azure&theme=dark" alt="Git, GitHub, Docker, Microsoft Azure" title="Git, GitHub, Docker, Microsoft Azure" />
 
 <img src="https://img.shields.io/badge/CI%2FCD-2f2f2f?style=for-the-badge" alt="CI/CD" /> <img src="https://img.shields.io/badge/Microservices-2f2f2f?style=for-the-badge" alt="Microservices" /> <img src="https://img.shields.io/badge/Dynatrace-2f2f2f?style=for-the-badge" alt="Dynatrace" />
 
